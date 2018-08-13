@@ -1,5 +1,6 @@
 ITC Air compatibility can be set up completely through config. For full functionality it requires the addition of hardpoints to aircraft, and the addition of the itc_air class to the aircraft.
 
+## ITC Air Class
 Example:
 ````
 class itc_air_default_jet {
