@@ -92,9 +92,11 @@ Apps cannot be left unimplemented.
 
 These systems and apps could be mixed and matched to match the real world capabilities of an aircraft, or implement any features you desire an aircraft to have.
 
-#### Modern multirole fighter
+#### Modern multirole fighter(F-18, F-16, Vanilla aircraft)
 
 This implements pretty much everything ITC Air has to offer
+
+For two-seaters like the F/A-18F, set `WSO = 1`
 ````
 class rover {
     capable = 1;
@@ -108,7 +110,7 @@ systems[] = {"UFC","SOI","TAXI","DSMS","MAVERICK","FCR","MFD","MFD_L","MFD_R","H
 mfdType = "classic";
 ````
 
-#### 3rd generation fighter
+#### 3rd generation fighter(F-4, Viggen)
 
 Removes the HMD, TGP, TAD, rover and SADL
 ````
@@ -116,10 +118,41 @@ class rover {
     capable = 0;
 };
 targeting_user = "pilot";
-tgp = 1;
+tgp = 0;
 wso = 0;
 mfdApps[] = {"DSMS"","STAT"","STPT","OPT","MAV","FCR"};
 systems[] = {"UFC","SOI","TAXI","DSMS","MAVERICK","FCR","MFD","MFD_L","MFD_R","AUTOPILOT","AP-MAN","ACMI"};
 mfdType = "classic";
 ````
 
+#### Modern helicopter
+
+Basic navigational features
+````
+class rover {
+    capable = 0;
+};
+targeting_user = "pilot";
+tgp = 0;
+wso = 0;
+mfdApps[] = {"DSMS"","STAT"","STPT","OPT"};
+systems[] = {"UFC","SOI","DSMS","MFD","MFD_L","MFD_R","ACMI"};
+mfdType = "classic";
+````
+
+
+#### Attack helicopter
+
+Basic navigational features, rover VDL
+````
+class rover {
+    capable = 1;
+    frequency_default = 5784;
+};
+targeting_user = "pilot";
+tgp = 0;
+wso = 0;
+mfdApps[] = {"DSMS"","STAT"","STPT","OPT"};
+systems[] = {"UFC","SOI","DSMS","MFD","MFD_L","MFD_R","ACMI"};
+mfdType = "classic";
+````
