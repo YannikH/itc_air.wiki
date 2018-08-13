@@ -35,11 +35,7 @@ The Rover is set up by adding the rover subclass, the first step of enabling it 
 
 The systems array defines a list of systems that will be running on the aircraft, currently not all ITC Air features are ran through this systems format, but ideally this will change in the future.
 
-### MFD Apps
-
-This lists the apps that will be available on this aircraft's MFDs, the first 5 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
-
-### Systems & Apps
+#### System Requirements & Apps
 
 Systems & Apps can be dependent on each other to fully function.
 
@@ -64,3 +60,9 @@ Systems & Apps can be dependent on each other to fully function.
 |ACMI|Not Implemented - Generates ACMI Logs for Tacview playback|MFD|OPT|
 
 *Optional, not required
+
+
+
+### MFD Apps
+
+This lists the apps that will be available on this aircraft's MFDs, the first 5 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
