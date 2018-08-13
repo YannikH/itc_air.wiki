@@ -44,7 +44,7 @@ This lists the apps that will be available on this aircraft's MFDs, the first 5 
 Systems & Apps can be dependent on each other to fully function.
 
 | __System__ | __Function__ | __Requirements__ | __Apps__ |
-|-------------|------------|------------|
+|-------------|------------|------------|------------|
 |UFC|Up-Front Controller, adds the number pad with hotkeys and mouse interaction|||
 |SOI|Sensor Of Interest, adds all sensor manipulation hotkeys|MFD||
 |TAXI|Adds reverse taxiing and taxi speed limiter|UFC||
