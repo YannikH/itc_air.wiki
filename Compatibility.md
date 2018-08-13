@@ -1,7 +1,7 @@
 ITC Air compatibility can be set up completely through config. For full functionality it requires the addition of hardpoints to aircraft, and the addition of the itc_air class to the aircraft.
 
 ## ITC Air Class
-## Example
+### Example
 ````
 class itc_air_default_jet {
     class rover {
@@ -19,7 +19,7 @@ class itc_air_default_jet {
 
 This is the basis for enabling ITC Air Systems on an aircraft. It consists of the following parts:
 
-## Legacy values
+### Legacy values
 
 `tgp = 1;`: This value will determine whether the TGP will have the new values overlayed, this will be replaced with a TGP system in a future update.
 
@@ -27,19 +27,19 @@ This is the basis for enabling ITC Air Systems on an aircraft. It consists of th
 
 `wso = 0;`: determines whether the aircraft has the WSO TGP enabled.
 
-## Rover
+### Rover
 
 The Rover is set up by adding the rover subclass, the first step of enabling it is adding the `capable = 1;` value, the second value, `frequency_default = 5784;` is the frequency the rover will be set to by default.
 
-## Systems
+### Systems
 
 The systems array defines a list of systems that will be running on the aircraft, currently not all ITC Air features are ran through this systems format, but ideally this will change in the future.
 
-## MFD Apps
+### MFD Apps
 
 This lists the apps that will be available on this aircraft's MFDs, the first 5 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
 
-## Systems & Apps
+### Systems & Apps
 
 Systems & Apps can be dependent on each other to fully function.
 
