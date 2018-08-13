@@ -93,7 +93,33 @@ Apps cannot be left unimplemented.
 These systems and apps could be mixed and matched to match the real world capabilities of an aircraft, or implement any features you desire an aircraft to have.
 
 #### Modern multirole fighter
+
+This implements pretty much everything ITC Air has to offer
 ````
+class rover {
+    capable = 1;
+    frequency_default = 5784;
+};
+targeting_user = "pilot";
+tgp = 1;
+wso = 0;
 mfdApps[] = {"DSMS","TGP","STAT","TAD","STPT","OPT","MAV","FCR","WPN"};
-      systems[] = {"F181E","UFC","SOI","TAXI","DSMS","MAVERICK","FCR","MFD","MFD_L","MFD_R","HMD","AUTOPILOT","AP-MAN","ROVER","FCS","ACMI"};
+systems[] = {"UFC","SOI","TAXI","DSMS","MAVERICK","FCR","MFD","MFD_L","MFD_R","HMD","AUTOPILOT","AP-MAN","ROVER","FCS","ACMI","SADL"};
+mfdType = "classic";
 ````
+
+#### 3rd generation fighter
+
+Removes the HMD, TGP, TAD, rover and SADL
+````
+class rover {
+    capable = 0;
+};
+targeting_user = "pilot";
+tgp = 1;
+wso = 0;
+mfdApps[] = {"DSMS"","STAT"","STPT","OPT","MAV","FCR"};
+systems[] = {"UFC","SOI","TAXI","DSMS","MAVERICK","FCR","MFD","MFD_L","MFD_R","AUTOPILOT","AP-MAN","ACMI"};
+mfdType = "classic";
+````
+
