@@ -83,3 +83,7 @@ This lists the apps that will be available on this aircraft's MFDs, the first 4 
 
 
 ### Future-proofing Systems & Apps
+
+Additional systems can be added to the systems list, and it will not cause any errors. On aircraft start-up, as the aircraft runs through the systems list, it will first check if any systems exist with that name, if not it will skip them. This allows you to add as of now unimplemented systems without causing any problems.
+
+Apps cannot be left unimplemented.
