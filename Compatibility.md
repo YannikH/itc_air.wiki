@@ -173,3 +173,5 @@ ITC Air uses a series of custom hardpoints, munitions and magazines. Magazine cl
 |BRU-42 Triple rack|itc_hp_bru42|Mk82, GBU-12, CBU-87, CBU-100|
 |BRU-61 Quad rack|itc_hp_bru61|GBU-39 SDB|
 |Cruise missiles|itc_hp_harpoon|JASSM|
+
+The distinction between smart and dumb hardpoints was made to reflect the real life presence of a 1760 connector, a data connector used to allow the airplane to communicate with the bomb, which is why the GBU-12 uses a dumb bomb hardpoint, as it does not require any special connectors.
