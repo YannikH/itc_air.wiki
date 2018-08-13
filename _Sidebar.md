@@ -2,7 +2,7 @@
 
 ## Tutorials
 
-* [Compatibility](https://github.com/YannikH/itc_air/wiki)
+* [Compatibility](https://github.com/YannikH/itc_air/wiki/Compatibility)
 
 ## Multi Function Display pages
 
