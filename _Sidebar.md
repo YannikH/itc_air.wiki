@@ -2,6 +2,8 @@
 
 ## Tutorials
 
+* [Compatibility](https://github.com/YannikH/itc_air/wiki)
+
 ## Multi Function Display pages
 
 * LST
