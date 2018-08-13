@@ -72,14 +72,14 @@ This lists the apps that will be available on this aircraft's MFDs, the first 4 
 
 | __App__ | __Function__ |
 |-------------|------------|
-|DSMS||
-|TGP||
-|STAT||
-|TAD||
-|STPT||
-|OPT||
-|MAV||
-|FCR||
+|DSMS|Manage weapons and weapon profiles|
+|TGP|View and manipulate TGP, enable IR Marker & Laser Spot Tracking|
+|STAT|Navigation info, Damage status & Systems restarting|
+|TAD|Moving Map, with EPLRS display when SADL active|
+|STPT|Steerpoint management|
+|OPT|General system options|
+|MAV|Maverick & Laser Maverick targeting|
+|FCR|Fire Control Radar|
 
 
 ### Future-proofing Systems & Apps
@@ -87,3 +87,6 @@ This lists the apps that will be available on this aircraft's MFDs, the first 4 
 Additional systems can be added to the systems list, and it will not cause any errors. On aircraft start-up, as the aircraft runs through the systems list, it will first check if any systems exist with that name, if not it will skip them. This allows you to add as of now unimplemented systems without causing any problems.
 
 Apps cannot be left unimplemented.
+
+### Specific setups
+
