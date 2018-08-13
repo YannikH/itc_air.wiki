@@ -68,4 +68,18 @@ Systems & Apps can be dependent on each other to fully function.
 
 This lists the apps that will be available on this aircraft's MFDs, the first 5 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
 
-#### 
+#### App List
+
+| __App__ | __Function__ |
+|-------------|------------|
+|DSMS||
+|TGP||
+|STAT||
+|TAD||
+|STPT||
+|OPT||
+|MAV||
+|FCR||
+
+
+### Future-proofing Systems & Apps
