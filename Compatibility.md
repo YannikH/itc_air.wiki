@@ -43,7 +43,21 @@ This lists the apps that will be available on this aircraft's MFDs, the first 5 
 
 Systems & Apps can be dependent on each other to fully function.
 
-| __System__ | __Function__ | __Requirements__ |
+| __System__ | __Function__ | __Requirements__ | __Apps__ |
 |-------------|------------|------------|
-|a|c||
-|b|d||
+|UFC|Up-Front Controller, adds the number pad with hotkeys and mouse interaction|||
+|SOI|Sensor Of Interest, adds all sensor manipulation hotkeys|MFD||
+|TAXI|Adds reverse taxiing and taxi speed limiter|UFC||
+|DSMS|Generates and implements munitions profiles|MFD|DSMS|
+|MAVERICK|Adds Maverick targeting system|SOI|MAV|
+|MFD|Adds MFDs|UFC||
+|MFD_L|Enables left MFD|MFD||
+|MFD_R|Enables right MFD|MFD||
+|HMD|Enables Scorpion HMD|||
+|AUTOPILOT|Enables autopilot|||
+|AP-MAN|Enables manual adjustment of HDG/ALT AP mode|MFD,AUTOPILOT|SYS|
+|ROVER|Rover Video Downlink|MFD|OPT|
+|SADL|Implements EPLRS Blue Force Tracking for TAD and HMD|||
+|FCS|Not Implemented - Fire Control System for CCRP |DSMS|DSMS|
+|FCR|Fire Control Radar|MFD|FCR|
+|F181E|Implements manual bomb bay opening for F-181E|MFD|OPT|
