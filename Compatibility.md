@@ -53,11 +53,13 @@ Systems & Apps can be dependent on each other to fully function.
 |MFD|Adds MFDs|UFC||
 |MFD_L|Enables left MFD|MFD||
 |MFD_R|Enables right MFD|MFD||
-|HMD|Enables Scorpion HMD|||
-|AUTOPILOT|Enables autopilot|||
+|HMD|Enables Scorpion HMD|*MFD,*SOI|*OPT|
+|AUTOPILOT|Enables autopilot||*OPT|
 |AP-MAN|Enables manual adjustment of HDG/ALT AP mode|MFD,AUTOPILOT|SYS|
 |ROVER|Rover Video Downlink|MFD|OPT|
-|SADL|Implements EPLRS Blue Force Tracking for TAD and HMD|||
+|SADL|Implements EPLRS Blue Force Tracking for TAD and HMD|*HMD|*TAD|
 |FCS|Not Implemented - Fire Control System for CCRP |DSMS|DSMS|
-|FCR|Fire Control Radar|MFD|FCR|
+|FCR|Fire Control Radar|MFD,SOI|FCR|
 |F181E|Implements manual bomb bay opening for F-181E|MFD|OPT|
+|ACMI|Not Implemented - Generates ACMI Logs for Tacview playback|MFD|OPT|
+*Optional, not required
