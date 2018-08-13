@@ -66,7 +66,7 @@ Systems & Apps can be dependent on each other to fully function.
 
 ### MFD Apps
 
-This lists the apps that will be available on this aircraft's MFDs, the first 5 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
+This lists the apps that will be available on this aircraft's MFDs, the first 4 apps will automatically be placed on the bottom side of the MFD, always quickly accessible, the following will occupy the left side first, and then the right, allowing a total of 15 apps.
 
 #### App List
 
