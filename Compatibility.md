@@ -29,7 +29,7 @@ This is the basis for enabling ITC Air Systems on an aircraft. It consists of th
 
 ### Rover
 
-The Rover is set up by adding the rover subclass, the first step of enabling it is adding the `capable = 1;` value, the second value, `frequency_default = 5784;` is the frequency the rover will be set to by default.
+The Rover is set up by adding the rover subclass, the first step of enabling it is adding the `capable = 1;` value, the second value, `frequency_default = 5784;` is the frequency the rover will be set to by default. Alongside this, ROVER also needs to be added as a system.
 
 Rover currently is confirmed to work with planes that implement the Jets DLC PilotCamera, effects with other aircraft may differ.
 
