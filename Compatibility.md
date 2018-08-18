@@ -60,6 +60,10 @@ Systems & Apps can be dependent on each other to fully function.
 |FCR|Fire Control Radar|MFD,SOI|FCR|
 |F181E|Implements manual bomb bay opening for F-181E|MFD|OPT|
 |ACMI|Not Implemented - Generates ACMI Logs for Tacview playback|MFD|OPT|
+|GCAS|Ground Collision warning|*MFD|OPT|
+|AGCAS|Automatic Ground Collision Avoidance System|AUTOPILOT,*MFD|OPT|
+|TGP|Targeting Pod Symbology & functionality|||
+|WPT|A-10C EGI inspired Waypoint System||WPT|
 
 *Optional, not required
 
