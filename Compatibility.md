@@ -163,13 +163,13 @@ ITC Air uses a series of custom hardpoints, munitions and magazines. Magazine cl
 
 | __Hardpoint__ | __Hardpoint name__ | __Munitions__ |
 |-------------|-------------|------------|
-|Dumb bombs|it_hp_dumb|Mk82, GBU-12, CBU-87, CBU-100|
-|Smart bombs|it_hp_smart|GBU-38, GBU-54|
+|Dumb bombs|itc_hp_dumb|Mk82, GBU-12, CBU-87, CBU-100|
+|Smart bombs|itc_hp_smart|GBU-38, GBU-54|
 |Rocket pod|itc_hp_dumb_rocket|M151 HE, M156 WP, M151 APKWS|
 |Lau-117 Maverick rail|itc_hp_lau117|AGM-65E/K/G|
 |BRU-33 Dual rack|itc_hp_bru33|Mk82, GBU-12, CBU-87, CBU-100|
 |BRU-55 Smart dual rack|itc_hp_bru55|GBU-38, GBU-54|
-|BRU-55/LAU-117 Dual maverick rail|it_hp_bru55_lau117|AGM-65E/K/G|
+|BRU-55/LAU-117 Dual maverick rail|itc_hp_bru55_lau117|AGM-65E/K/G|
 |BRU-42 Triple rack|itc_hp_bru42|Mk82, GBU-12, CBU-87, CBU-100|
 |BRU-61 Quad rack|itc_hp_bru61|GBU-39 SDB|
 |Cruise missiles|itc_hp_harpoon|JASSM|
