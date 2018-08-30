@@ -63,7 +63,8 @@ Systems & Apps can be dependent on each other to fully function.
 |GCAS|Ground Collision warning|*MFD|OPT|
 |AGCAS|Automatic Ground Collision Avoidance System|AUTOPILOT,*MFD|OPT|
 |TGP|Targeting Pod Symbology & functionality|||
-|WPT|A-10C EGI inspired Waypoint System||WPT|
+|WPT|A-10C EGI inspired Waypoint System||STPT|
+|TAD|Tactical Awareness Display system||TAD|
 
 *Optional, not required
 
