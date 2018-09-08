@@ -56,7 +56,7 @@ Systems & Apps can be dependent on each other to fully function.
 |AP-MAN|Enables manual adjustment of HDG/ALT AP mode|MFD,AUTOPILOT|SYS|
 |ROVER|Rover Video Downlink|MFD|OPT|
 |SADL|Implements EPLRS Blue Force Tracking for TAD and HMD|*HMD|*TAD|
-|FCS|Not Implemented - Fire Control System for CCRP |DSMS|DSMS|
+|FCS|Fire Control System for CCRP |DSMS,HUD|DSMS|
 |FCR|Fire Control Radar|MFD,SOI|FCR|
 |F181E|Implements manual bomb bay opening for F-181E|MFD|OPT|
 |ACMI|Not Implemented - Generates ACMI Logs for Tacview playback|MFD|OPT|
@@ -65,6 +65,7 @@ Systems & Apps can be dependent on each other to fully function.
 |TGP|Targeting Pod Symbology & functionality|||
 |WPT|A-10C EGI inspired Waypoint System||STPT|
 |TAD|Tactical Awareness Display system||TAD|
+|HUD|Heads Up Display|||
 
 *Optional, not required
 
