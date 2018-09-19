@@ -1,6 +1,6 @@
 # Aircraft System Development
 
-This guide will go over the basics of creating a system for ITC Air Systems. It will explain common folder structure, naming schemes, and how it ties in to the rest of the mod.
+This guide will go over the basics of creating a system for ITC Air Systems. It will explain common folder structure, naming schemes, and how it ties in to the rest of the mod. It will also quickly go over the options system to allow easy integration to the MFDs.
 
 ## System concept
 
@@ -50,3 +50,28 @@ Ideally other systems using a system should isNil check variables, but using ini
 ### uiConfig
 
 Not present in the example: uiConfig is used to house hpp files used for dialogs.
+
+## Options framework
+
+The ITC Air MFDs feature an options page to add a simple script based method of user configuration.
+
+![options page](https://i.imgur.com/4rgMk3V.png)
+
+The options page lists some options introduced by systems, and allows users to change the values of these options.
+
+New options can be registered anywhere, but is generally done in a system's **setup function**, an option is registered by calling:
+
+```
+[
+  _vehicle, 
+  [
+    missionNameSpace,
+    "itc_air_gcas_on",
+    true,
+    "GCAS ON",
+    {},
+    "cycle",
+    [false, true]
+  ]
+] call itc_air_common_fnc_addOption;
+```
