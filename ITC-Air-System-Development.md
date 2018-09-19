@@ -14,4 +14,4 @@ Systems are initialised when a player enters an aircraft, and they are shut down
 
 Every system is a separate folder that packs to a separate pbo. Pictured is the GCAS(Ground Collision Avoidance System) system, which warns players of ground collisions, and when combined with the AGCAS(Automated GCAS) system can initiate the auto-pilot to avoid collisions.
 
-Systems folders are named itc_air_sys__name_
+Systems folders are named itc_air_sys_name
