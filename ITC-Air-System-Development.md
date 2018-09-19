@@ -1,6 +1,6 @@
 # Aircraft System Development
 
-This guide will go over the basics of creating a system for ITC Air Systems. It will explain common folder structure, naming schemes, and how it ties in to the rest of the mod. It will also quickly go over the options system to allow easy integration to the MFDs.
+This document will go over the basics of a system's setup for ITC Air Systems. It will explain common folder structure, naming schemes, and how it ties in to the rest of the mod. It will also quickly go over the options system to allow easy integration to the MFDs.
 
 ## System concept
 
