@@ -63,15 +63,16 @@ New options can be registered anywhere, but is generally done in a system's **se
 
 ```
 [
-  _vehicle, 
+  _vehicle, //vehicle to which the option is applied
   [
-    missionNameSpace,
-    "itc_air_gcas_on",
-    true,
-    "GCAS ON",
-    {},
-    "cycle",
-    [false, true]
+    missionNameSpace, //option variable namespace
+    "itc_air_gcas_on", //option variable name
+    true, //default value
+    "GCAS ON", //options page label
+    {}, //onChange code
+    "cycle", //option data type, can be "cycle" for a rotary input or "UFC" for a numeric input
+    [false, true], //data type option: when "cycle":it's an array of values, when "UFC": number validation code
+    false //optional: when "UFC" is used, this defines whether to parse the number to an int or keep it as string
   ]
 ] call itc_air_common_fnc_addOption;
 ```
